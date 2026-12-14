@@ -4,13 +4,6 @@ A full-stack, real-time API Rate Limiting and Monitoring System built with **Spr
 
 ---
 
-## 🔗 Links
-
-* **YouTube Demo Video:** [Watch Demo](https://www.youtube.com/watch?v=ScePRdUNRNw)
-* **API Documentation (Postman):** [View Docs](https://documenter.getpostman.com/view/39216679/2sBXqCNiTR)
-
----
-
 ## 🚀 Key Features
 
 * **🔐 Multi-Layer Authentication:** JWT-based login and registration with automatic, unique **API Key generation** for every user.
